@@ -17,3 +17,7 @@ Once someone commissions a piece of work, the delivery workflow below helps the 
 **Try a delivery with two participants.** One person owns the decision and can make or commission a first version. Give the other participant the brief and that version. Ask them to name one thing that could make it fail for its intended audience. Have the owner act on the answer and tell the reviewer what happened. Add a third participant when they bring a missing skill, source, tool, or lived experience.
 
 The original team used Codex, Astra, Claude Fable, ChatGPT Pro, and Gemini Carbon. The jobs transfer to a team of editors, designers, operators, engineers, domain experts, or any mix of people and models. The [research example](examples/opengoat/README.md) includes runnable evidence if you want to see how we checked our own account.
+
+## License
+
+You can reuse and adapt the original guide, prompts, and examples under the [MIT License](LICENSE). Quoted passages retain their original attribution and terms.
