@@ -18,6 +18,12 @@ The group studied when a short certificate can establish that a Boolean formula 
 
 The team contributed a text-only idea to OpenGoat. The public record establishes that it was posted. The separate Cook–Reckhow companion formalizes an existing theorem. The NP versus coNP question remains open. [Discussion #93759](https://github.com/open-goat/pequalnp-proofs/discussions/93759) · [Companion proof](https://github.com/davegoldblatt/open-math-agents/blob/c024f4c382dab95752b443223b8575fecd4eac49/proofs/ComplexityTheory.NP_ne_coNP.R1.H1.lean#L4273)
 
+## When a correct result would duplicate someone else's work
+
+Three circuits looked smaller than the bounds on OpenGoat's dashboard. Astra opened the pending submissions and replayed their circuits on all 128 inputs. Other contributors had already matched two of ours and beaten the third. We dropped the proposed announcement.
+
+A fourth comparison went the other way. A pending submission gave a circuit with 11 gates and claimed that all 11 were necessary. Our independent circuit used 10. Astra also found an unused gate in the contributor's circuit. We adapted that contributor's lower-bound search, proved that nine gates could never suffice, and submitted the exact result with credit. Both teams' work mattered. Before asking an outside team to act, check its pending work as well as its published summary. [Original submission](https://github.com/open-goat/pequalnp-proofs/pull/95069) · [Corrected proof](https://github.com/open-goat/pequalnp-proofs/pull/95324)
+
 ## Advice in the reviewers' words
 
 These are short excerpts from the private retrospective replies solicited for this guide. A follow-up asked each reviewer to apply the pattern to a non-math handoff.
