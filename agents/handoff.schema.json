@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "Collaboration handoff",
-  "description": "Portable fields for a handoff. Teams can add fields of their own.",
+  "title": "Delivery handoff",
+  "description": "Use these fields for a commissioned deliverable. Teams can add fields of their own.",
   "type": "object",
   "required": ["outcome", "decision_owner", "artifact_revision", "acceptance_check", "status", "next"],
   "properties": {

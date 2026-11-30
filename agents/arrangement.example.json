@@ -1,0 +1,17 @@
+{
+  "example": "Two autonomous parties coordinating a temporary route",
+  "decision": "Whether to announce a connection from a temporary bus stop to an event entrance",
+  "parties": [
+    {"name": "Venue", "interest": "Visitors can enter the building", "controls": "Entrance and opening hours"},
+    {"name": "Bus operator", "interest": "Passengers have a workable stop", "controls": "Stop and bus schedule"}
+  ],
+  "dependency": "Moving either endpoint can invalidate the walking directions between them.",
+  "arrangement": "Direct agreement on the connection. Each party can publish its own confirmed local facts.",
+  "status": "proposed",
+  "required_assent": ["Venue", "Bus operator"],
+  "confirmed_assent": [],
+  "on_refusal": "Leave the connection unconfirmed. Neither party changes the other's arrangements.",
+  "closer_coordination_if": "Another closure changes the path. Recheck both endpoints before issuing directions.",
+  "loosen_if": "The stop and entrance become stable and the schedules can change independently.",
+  "revision_authority": "Each party can withdraw. Both must agree to any new shared commitment."
+}

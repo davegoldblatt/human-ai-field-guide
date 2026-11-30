@@ -1,5 +1,7 @@
 # Working together
 
+Use this workflow when someone has commissioned a deliverable and can accept it. When the purpose or the agreement is still open, start with [What needs to happen together?](designing-collaboration.md).
+
 ## Before anyone makes a draft
 
 Ask the person commissioning the work, “Who will use this, and what do they need to do with it?” Write down their answer in their words. Agree on one example they would accept and one they would send back. Record any real deadline or constraint. A request to draft an announcement leaves the decision to send it with its owner.

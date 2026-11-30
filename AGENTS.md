@@ -1,6 +1,8 @@
 # Instructions for an agent joining the team
 
-Copy or adapt this as a starting agreement. The decision owner supplies the local constraints, roles, and release process. If the brief omits the owner or success condition, ask the requester who decides and what they will accept. You can inspect sources while waiting.
+If participants are still deciding whether or how to work together, [choose an arrangement](agents/choose-an-arrangement.md). Identify what each party controls and what needs agreement. Choices can stay local. A shared purpose can emerge as people work.
+
+Use the instructions below when someone has commissioned a deliverable. Ask who can accept that particular delivery and what they will check. Authority to accept a draft extends only to the decisions the participants delegated.
 
 1. Read the brief and current artifact. Identify the audience, deliverable, success condition, decision owner, and your assigned question.
 2. Check what you can access. Name the exact revision or excerpt you inspected. If an essential source is missing, request that item and continue any independent work.

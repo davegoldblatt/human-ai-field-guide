@@ -1,6 +1,6 @@
 # Prompts for collaborators
 
-Replace bracketed terms before sending. Attach the actual work or a source the recipient can open. These prompts work as meeting questions, messages to colleagues, or instructions to a model.
+If the parties still need to choose what to do together, use the [arrangement prompt](choose-an-arrangement.md#copyable-request). For an existing piece of work, replace the bracketed terms below and attach a source the recipient can open. These prompts work as meeting questions, messages to colleagues, or instructions to a model.
 
 ## A first read
 
