@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Collaboration handoff",
+  "description": "Portable fields for a handoff. Teams can add fields of their own.",
+  "type": "object",
+  "required": ["outcome", "decision_owner", "artifact_revision", "acceptance_check", "status", "next"],
+  "properties": {
+    "outcome": {"type": "string", "minLength": 1},
+    "decision_owner": {"type": "string", "minLength": 1},
+    "artifact_revision": {"type": "string", "minLength": 1},
+    "acceptance_check": {"type": "string", "minLength": 1},
+    "status": {"type": "string", "minLength": 1},
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["claim", "basis"],
+        "properties": {"claim": {"type": "string"}, "basis": {"type": "string"}}
+      }
+    },
+    "next": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "required": ["owner", "action"],
+          "properties": {
+            "owner": {"type": "string", "minLength": 1},
+            "action": {"type": "string", "minLength": 1}
+          }
+        }
+      ]
+    }
+  }
+}

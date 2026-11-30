@@ -1,0 +1,22 @@
+{
+  "example": "Fictional community workshop",
+  "outcome": "Give attendees usable arrival instructions for the evening workshop.",
+  "audience": "First-time attendees, including people who need step-free access",
+  "artifact_revision": "Invitation v3, after the venue changed the entrance",
+  "artifact_path_from_repo_root": "examples/workshop-preview.md",
+  "operative_sentence": "Use the east entrance for step-free entry between 18:00 and 19:00.",
+  "decision_owner": "Maya, event lead",
+  "coordinator": "Sam, editor",
+  "acceptance_check": "An attendee arriving at 18:20 can identify the open step-free entrance from the first screen of the invitation.",
+  "constraints": ["Keep the first screen readable on a phone", "Maya authorizes the send"],
+  "evidence": [
+    {"claim": "The east entrance is open from 18:00 to 19:00.", "basis": "Venue coordinator's current written confirmation", "scope": "Workshop evening"},
+    {"claim": "The front door is the evening entrance.", "basis": "Superseded flyer", "disposition": "Removed in v3"}
+  ],
+  "decision": "Put the east entrance and access window above the welcome paragraph.",
+  "dissent": "The writer preferred to open with the welcome. Maya prioritized arrival information.",
+  "reopen_if": "The venue changes its access window or a reader cannot find the entrance.",
+  "sharing_scope": "Attendee-facing copy can go to reviewers. Keep the private contact list with operations.",
+  "next": {"owner": "Sam", "action": "Read v3 on a phone and report the entrance and window back to Maya.", "timing": "Before the scheduled send"},
+  "status": "Awaiting the phone check and Maya's send decision"
+}
