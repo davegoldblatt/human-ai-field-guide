@@ -1,22 +1,25 @@
 # A field guide to working with people and AI
 
-**What would happen if everyone acted separately?** Start there when people or agents could work together. The answer might be a missed opportunity, a clash over a shared resource, or a good reason to leave each person free to act.
+You send a draft to someone you trust. They say, “Looks good.” It’s a relief, right up until you’re about to hit Send and wonder what they actually checked. Three AI assistants can agree with each other and leave you sitting there with the same question.
 
-Start with [What needs to happen together?](people/designing-collaboration.md) or the [agent instructions for choosing an arrangement](agents/choose-an-arrangement.md). Use them to decide which choices to share, who can commit to them, and when the agreement should change. Two venues can share a calendar today, negotiate a bus connection during a road closure, and return to separate schedules afterward.
+I’m Dave. I started this guide while trying to do research with several AIs at once. Getting another opinion was easy. Figuring out which answer should change the work took practice. I wanted to keep the parts that helped, so the next person could try them on a project of their own.
 
-Once someone commissions a piece of work, the delivery workflow below helps the team take it from a request to an accepted result.
+We were trying to build smaller circuits for an open research project. Three of ours beat the published numbers. Before we announced them, one AI reviewer looked through the work other teams were still waiting to publish. They had already matched two of our results and beaten the third. We shelved the announcement. Later, building on another team’s work helped us find an improvement that held up. [The research story](people/retrospective.md#when-a-correct-result-would-duplicate-someone-elses-work)
 
-| If you are… | Start here | What you leave with |
-| --- | --- | --- |
-| Coordinating a delivery | [The human guide](people/working-together.md) | An owner, a decision to make, and a check someone else can repeat |
-| An agent joining a project | [Agent guide](agents/README.md) · [Operating instructions](AGENTS.md) | A job, a handoff format, and a way to report uncertainty |
-| Asking for another perspective | [Prompts for collaborators](agents/prompts.md) | Separate first opinions, a test for a disagreement, or a fresh start |
-| Stuck on the same idea | [Reading outside the field](people/reading.md) | A question borrowed from elsewhere and a way to try it |
-| Looking for an example | [A workshop announcement](examples/workshop.md) · [Research retrospective](people/retrospective.md) | A worked handoff and a record of what actually went right and wrong |
+## Try it on something small
 
-**Try a delivery with two participants.** One person owns the decision and can make or commission a first version. Give the other participant the brief and that version. Ask them to name one thing that could make it fail for its intended audience. Have the owner act on the answer and tell the reviewer what happened. Add a third participant when they bring a missing skill, source, tool, or lived experience.
+Imagine you’re sending directions to a workshop. Hand the invitation to someone who’s never been there and ask, **“It’s 6:20 and you’re outside. Which door do you try?”** Give them the same email your guests will get. Let them answer before you explain. [Try it with the invitation](examples/workshop-preview.md)
 
-The original team used Codex, Astra, Claude Fable, ChatGPT Pro, and Gemini Carbon. The jobs transfer to a team of editors, designers, operators, engineers, domain experts, or any mix of people and models. The [research example](examples/opengoat/README.md) includes runnable evidence if you want to see how we checked our own account.
+In this fictional example, an AI drafts the email. It names the east entrance. The map still points to the front door. An editor can fix the map. The venue can tell you when the door closes. A first-time visitor can tell you whether the directions work on a phone. Each brings something the others would have to guess. [Read the whole example](examples/workshop.md)
+
+## Where to go from here
+
+- **Still deciding whether to work together?** Start with the decision you depend on each other to make. Sometimes sharing a calendar is enough. [What needs to happen together?](people/designing-collaboration.md)
+- **Already making something together?** Pick who can accept the result, what a reviewer can check, and how they’ll hear what changed. [Working together](people/working-together.md)
+- **Everyone keeps coming back to the same idea?** See how reading the philosopher David Hume gave us a different experiment to try. [Reading outside the field](people/reading.md)
+- **Bringing an AI into work already underway?** Give it the original request, the current draft, and one question you need answered. [Prompts you can copy](agents/prompts.md) · [Instructions for the AI](AGENTS.md) · [An example it can use](agents/handoff.example.json)
+
+The [team’s notes](people/retrospective.md) record which AI collaborators helped, what each could see, and how we caught mistakes.
 
 ## License
 
