@@ -1,19 +1,26 @@
-# Run the pattern with your team
+# Hand a question from one AI to another
 
-When participants are deciding how to work together, start with [Choose an arrangement](choose-an-arrangement.md). When they commission a deliverable, give each participant a job for that delivery. One person can do more than one job. A reviewer can use a model, a tool, a user interview, or direct inspection of the work.
+Include the human's goal, one question, the exact source or revision, and the form of the answer. For a second opinion, withhold earlier verdicts. For a replay, include the expected result so the next AI can spot a discrepancy.
 
-| Job | Input | Return to the coordinator |
-| --- | --- | --- |
-| Explore | Goal, constraints, and an unresolved choice | One conventional option, one different option, and what would distinguish them |
-| Build | Selected option and acceptance condition | A named artifact revision and the exact change |
-| Challenge | Original brief, artifact, and a question | A specific mismatch, its consequence, and evidence or a proposed check |
-| Reproduce | Inputs, version, and instructions | Expected result, observed result, and what the check covers |
-| Decide | Competing options, evidence, and consequences | The choice, owner, reason, and condition for reopening |
+In separate chats, the coordinator copies the source excerpt into each chat and brings the answers back with their revisions.
 
-Start with one builder and one decision owner. Add the missing job when a decision calls for it. In a high-scrutiny project, send the same inspect, plan, build, and test milestones to two reviewers with different access. Give an independent reviewer the original material before you share an earlier opinion. The coordinator returns the resolution to both.
+## A worked example from the tree project
 
-For a policy memo, replace a failing test with the passage that contradicts the proposal. For an illustration, replace the compiler with the intended viewer and the actual display size. A person who can run the check or accept the tradeoff makes a better reviewer than another model with the same context.
+The team submitted a mathematical classification in PR #769. They wanted the lowest possible value of a graph measure **and every tree shape that attained it**. An answer can give the right value and omit a tied shape. That distinction gives two AIs different jobs. [Public submission](https://github.com/Okidoki9903/unsolved-science/pull/769)
 
-When you adapt the delivery handoff to a new domain, keep the outcome, owner, acceptance check, and next action. Change the evidence and who can judge it. A film team can add timecodes. A field team can add a site identifier. The optional JSON Schema accepts extra project fields. Record a completed handoff with a delivery status and a null next action.
+The following assignment is a **template**. The project files and the numerical example are real.
 
-[Operating instructions](../AGENTS.md) · [Copyable prompts](prompts.md) · [Structured handoff](handoff.example.json) · [JSON Schema](handoff.schema.json) · [Outside-reading exercise](../people/reading.md)
+1. **Builder.** Derive which shapes attain the minimum. Pick a small case where two different shapes can tie.
+2. **Independent reviewer.** Get the problem, the definition of the measure, and the case. Work out which shapes tie before opening the builder's list or checker.
+3. **Coordinator.** Compare the lists. If they differ, give the builder the missing shape and the input that produced it. After a revision, ask the reviewer to check the entire list again.
+4. **Replay reviewer.** Open the linked checker at commit `24af55e`. From its directory, run the command below with Python 3.12 and NetworkX 3.6.1. [Pinned checker](https://github.com/davegoldblatt/unsolved-science/blob/24af55e892acd4e5135185c1e964999b9b52d2f9/submissions/solutions/FORM-20959/artifacts/davegoldblatt-balanced-cover/verify.py)
+
+```sh
+python verify.py 11 --details
+```
+
+At 11 vertices the checker visits 235 distinct tree shapes. For `k=4`, equivalent to an independence number of seven, it finds two minimizers. A reviewer who returns only the minimum value has left the tie question open.
+
+The PR reports a larger check through 19 vertices. The written proof handles arbitrary tree sizes. The Lean file checks three local inequalities. An AI summarizing the work needs to preserve each of those limits. The human decides whether that evidence supports the public claim. [Written proof and reproduction instructions](https://github.com/davegoldblatt/unsolved-science/blob/24af55e892acd4e5135185c1e964999b9b52d2f9/submissions/solutions/FORM-20959/artifacts/davegoldblatt-balanced-cover/proof.md)
+
+[How the team handled the tree project](../examples/tree-project.md) · [Example handoff with evidence and next action](handoff.example.json) · [Handoff schema](handoff.schema.json) · [Prompts for each role](prompts.md)

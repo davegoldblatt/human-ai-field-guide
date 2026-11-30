@@ -1,17 +1,26 @@
 {
-  "example": "Two autonomous parties coordinating a temporary route",
-  "decision": "Whether to announce a connection from a temporary bus stop to an event entrance",
-  "parties": [
-    {"name": "Venue", "interest": "Visitors can enter the building", "controls": "Entrance and opening hours"},
-    {"name": "Bus operator", "interest": "Passengers have a workable stop", "controls": "Stop and bus schedule"}
+  "example": "Illustrative AI assignments for the tree classification in PR 769",
+  "source": "https://github.com/Okidoki9903/unsolved-science/pull/769",
+  "goal": "Give the minimum and identify every tree shape that attains it.",
+  "assignments": [
+    {
+      "role": "Builder",
+      "receives": "The original problem and its definitions.",
+      "returns": "A candidate classification and the revision for review.",
+      "edits": "The proof draft."
+    },
+    {
+      "role": "Independent reviewer",
+      "receives": "The original problem and one small input. The coordinator holds back the candidate's list of shapes and the checker output.",
+      "returns": "A first list of minimizing shapes, the method used, and any input on which the result is uncertain."
+    },
+    {
+      "role": "Replay reviewer",
+      "receives": "The pinned checker, run instructions, and the expected output.",
+      "returns": "The revision, observed values, all tied shapes, and the range checked."
+    }
   ],
-  "dependency": "Moving either endpoint can invalidate the walking directions between them.",
-  "arrangement": "Direct agreement on the connection. Each party can publish its own confirmed local facts.",
-  "status": "proposed",
-  "required_assent": ["Venue", "Bus operator"],
-  "confirmed_assent": [],
-  "on_refusal": "Leave the connection unconfirmed. Neither party changes the other's arrangements.",
-  "closer_coordination_if": "Another closure changes the path. Recheck both endpoints before issuing directions.",
-  "loosen_if": "The stop and entrance become stable and the schedules can change independently.",
-  "revision_authority": "Each party can withdraw. Both must agree to any new shared commitment."
+  "if_the_lists_differ": "The coordinator names the disputed shape. The builder checks its score and updates the draft if needed. The reviewer checks the revised classification against the same case.",
+  "when_to_stop": "Both lists agree or the coordinator can explain the unresolved difference to the human. Repeat a review only if new evidence can change the decision.",
+  "human_decision": "Choose the claim to publish and authorize release."
 }

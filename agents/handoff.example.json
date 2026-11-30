@@ -1,22 +1,30 @@
 {
-  "example": "Fictional community workshop",
-  "outcome": "Give attendees usable arrival instructions for the evening workshop.",
-  "audience": "First-time attendees, including people who need step-free access",
-  "artifact_revision": "Invitation v3, after the venue changed the entrance",
-  "artifact_path_from_repo_root": "examples/workshop-preview.md",
-  "operative_sentence": "Use the east entrance for step-free entry between 18:00 and 19:00.",
-  "decision_owner": "Maya, event lead",
-  "coordinator": "Sam, editor",
-  "acceptance_check": "An attendee arriving at 18:20 can identify the open step-free entrance from the first screen of the invitation.",
-  "constraints": ["Keep the first screen readable on a phone", "Maya authorizes the send"],
+  "example": "Illustrative handoff for a replay reviewer. The artifact, revision, and reported results are public. The assignment is a template.",
+  "outcome": "Check that the classification includes every tree shape tied for the lowest score in one finite case.",
+  "decision_owner": "The human leading the project decides whether the available evidence supports release.",
+  "artifact_revision": "davegoldblatt/unsolved-science@24af55e892acd4e5135185c1e964999b9b52d2f9",
+  "artifact_url": "https://github.com/davegoldblatt/unsolved-science/blob/24af55e892acd4e5135185c1e964999b9b52d2f9/submissions/solutions/FORM-20959/artifacts/davegoldblatt-balanced-cover/verify.py",
+  "working_directory": "submissions/solutions/FORM-20959/artifacts/davegoldblatt-balanced-cover",
+  "environment": "Python 3.12 and NetworkX 3.6.1",
+  "command": "python verify.py 11 --details",
+  "acceptance_check": "Report the number of tree shapes visited at 11 vertices and every minimizing shape code for k=4. The run should visit 235 shapes and return two minimizing codes in that class.",
+  "reviewer_context": "The replay reviewer can see the expected counts. An independent search needs a separate first pass with the problem definition alone.",
   "evidence": [
-    {"claim": "The east entrance is open from 18:00 to 19:00.", "basis": "Venue coordinator's current written confirmation", "scope": "Workshop evening"},
-    {"claim": "The front door is the evening entrance.", "basis": "Superseded flyer", "disposition": "Removed in v3"}
+    {
+      "claim": "The submission reports checking 522,959 distinct trees with one through 19 vertices.",
+      "basis": "Reported in PR 769 and its proof document.",
+      "source": "https://github.com/Okidoki9903/unsolved-science/pull/769"
+    },
+    {
+      "claim": "The Lean file checks three local inequalities used in the written proof.",
+      "basis": "The proof document lists the three checks and identifies the general argument.",
+      "source": "https://github.com/davegoldblatt/unsolved-science/blob/24af55e892acd4e5135185c1e964999b9b52d2f9/submissions/solutions/FORM-20959/artifacts/davegoldblatt-balanced-cover/proof.md"
+    }
   ],
-  "decision": "Put the east entrance and access window above the welcome paragraph.",
-  "dissent": "The writer preferred to open with the welcome. Maya prioritized arrival information.",
-  "reopen_if": "The venue changes its access window or a reader cannot find the entrance.",
-  "sharing_scope": "Attendee-facing copy can go to reviewers. Keep the private contact list with operations.",
-  "next": {"owner": "Sam", "action": "Read v3 on a phone and report the entrance and window back to Maya.", "timing": "Before the scheduled send"},
-  "status": "Awaiting the phone check and Maya's send decision"
+  "if_the_result_differs": "Return the revision, both shape lists, and the first difference to the builder. Recheck the replacement revision on the same input.",
+  "status": "Template awaiting the recipient's replay.",
+  "next": {
+    "owner": "Replay reviewer",
+    "action": "Run the command and return the two codes, the observed count, and any discrepancy."
+  }
 }

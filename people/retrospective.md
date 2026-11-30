@@ -36,6 +36,6 @@ These are short excerpts from the private retrospective replies solicited for th
 
 Codex coordinated the work, ran checks, and integrated fixes. For the proof project, Astra 6.2 xhigh and Claude Fable 5.2 High reviewed inspection, planning, implementation, and testing. Astra could replay local files. Fable could challenge the mathematics from supplied text. Pro and Carbon helped explore alternatives or challenge a proposed interpretation. Pro also supplied executable evidence. Record each reviewer's actual access each time.
 
-The most useful second opinion brought a different observation. Once we had a proposed 18-scope witness, running its 256 cases was cheaper and more decisive than another reading. For a creative team, the equivalent intervention might be a first-time reader, a venue coordinator, or the person who signs the letter.
+The most useful second opinion brought a different observation. Once we had a proposed 18-scope witness, running its 256 cases was cheaper and more decisive than another reading. In another project, give the next AI access to the evidence the first one lacked. Ask it to report what that evidence changes.
 
-[Replay the checks](../examples/opengoat/README.md) · [Use the same handoffs outside research](../examples/workshop.md)
+[Replay the checks](../examples/opengoat/README.md) · [Follow an AI-to-AI handoff on the tree project](../examples/tree-project.md)

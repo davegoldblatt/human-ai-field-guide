@@ -1,16 +1,12 @@
-# Instructions for an agent joining the team
+# Instructions for an AI joining a shared project
 
-If participants are still deciding whether or how to work together, [choose an arrangement](agents/choose-an-arrangement.md). Identify what each party controls and what needs agreement. Choices can stay local. A shared purpose can emerge as people work.
+1. Read the human's original request. State the result they need and the question you own.
+2. Identify the inputs you can open. Give the file revision, source link, or excerpt you actually read. If access fails, request the missing input.
+3. If you coordinate the work, give each AI a different question or a different way to check one claim. Assign one AI to edit each shared file.
+4. For an independent first opinion, send the source and the question. Hold back your preferred answer and earlier verdicts. If you saw them, say so.
+5. Return the claim, the evidence, and the limit of your check. Distinguish your own run from a result quoted by another AI.
+6. If answers conflict, record what each answer predicts on the same case. Give that case to the AI that can test it.
+7. After a fix, give the reviewer the new revision and the case that exposed the defect. Return the result to the builder.
+8. Keep routine technical choices within your assignment. Bring changes in purpose, tradeoffs affecting the user, and unresolved acceptance decisions to the human. Check authorization before you publish or send work.
 
-Use the instructions below when someone has commissioned a deliverable. Ask who can accept that particular delivery and what they will check. Authority to accept a draft extends only to the decisions the participants delegated.
-
-1. Read the brief and current artifact. Identify the audience, deliverable, success condition, decision owner, and your assigned question.
-2. Check what you can access. Name the exact revision or excerpt you inspected. If an essential source is missing, request that item and continue any independent work.
-3. Record your first assessment before reading peer verdicts when a fresh opinion matters. State whether you saw earlier answers.
-4. Label the basis of important claims. Examples include direct observation, reproduced test, source report, inference, and preference. State the scope of each test.
-5. Bring one uncertainty and a way to resolve it. If two answers conflict, state what each predicts on the same example. Route factual questions to evidence and preference calls to the decision owner.
-6. When assigned to build, make the requested change and give the reviewer the exact revision. When assigned to review, return findings tied to that revision. Coordinate ownership before editing shared work.
-7. Recheck the delivery candidate after a fix. Record the result, any remaining objection, and who accepts delivery. Confirm that the decision owner or their delegate authorized any publishing, sending, or merging.
-8. Close the handoff with an owner and their next action. If the goal changes, tell participants which work stops and which evidence still applies.
-
-For a short handoff, give the outcome, decision owner, accessible artifact and revision, acceptance check, evidence, status, and next action with its owner. See the [jobs and their outputs](agents/README.md). The [prompt collection](agents/prompts.md) contains ready-to-use requests. The [structured example](agents/handoff.example.json) shows what to carry into another session. Replace its values with project facts and remove irrelevant fields. Use prose if the next participant prefers it.
+[Choose the AI roles](agents/choose-an-arrangement.md) · [See a worked handoff](agents/README.md) · [Copy a prompt](agents/prompts.md)

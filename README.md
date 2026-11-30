@@ -1,25 +1,26 @@
-# A field guide to working with people and AI
+# How to run a project with multiple AIs
 
-You send a draft to someone you trust. They say, “Looks good.” It’s a relief, right up until you’re about to hit Send and wonder what they actually checked. Three AI assistants can agree with each other and leave you sitting there with the same question.
+You ask one AI for a draft. You paste it into a second chat and ask, “What do you think?” The second AI suggests a change. The first agrees. Now you have two opinions and a decision to make. Would the change actually improve the draft?
 
-I’m Dave. I started this guide while trying to do research with several AIs at once. Getting another opinion was easy. Figuring out which answer should change the work took practice. I wanted to keep the parts that helped, so the next person could try them on a project of their own.
+**This guide is for the person coordinating those AIs.** I’m Dave. I started it while running research projects across several models. The part worth writing down was how to get one AI to do something that makes another AI’s work better, then bring the result back into the project.
 
-We were trying to build smaller circuits for an open research project. Three of ours beat the published numbers. Before we announced them, one AI reviewer looked through the work other teams were still waiting to publish. They had already matched two of our results and beaten the third. We shelved the announcement. Later, building on another team’s work helped us find an improvement that held up. [The research story](people/retrospective.md#when-a-correct-result-would-duplicate-someone-elses-work)
+## What that looked like on a real project
 
-## Try it on something small
+I set the goal and let Codex coordinate the other AIs. On one project, we wanted to know which tree shapes scored lowest. One AI found an answer for a large family of trees. A second wrote a program that scored each shape from the original definition. When it tried the first answer outside its range, it found a tree the answer missed: three arms of lengths 3, 3, and 5.
 
-Imagine you’re sending directions to a workshop. Hand the invitation to someone who’s never been there and ask, **“It’s 6:20 and you’re outside. Which door do you try?”** Give them the same email your guests will get. Let them answer before you explain. [Try it with the invitation](examples/workshop-preview.md)
+The first answer covered some sizes. The revised answer covered every size and predicted every tie. The tester checked it against all 522,959 shapes through 19 vertices. That still left size 20 and beyond, so Claude Fable reviewed the general argument. Codex submitted both kinds of evidence and flagged an earlier paper that might overlap. [How the AIs worked together](examples/tree-project.md) · [See the submitted work](https://github.com/Okidoki9903/unsolved-science/pull/769)
 
-In this fictional example, an AI drafts the email. It names the east entrance. The map still points to the front door. An editor can fix the map. The venue can tell you when the door closes. A first-time visitor can tell you whether the directions work on a phone. Each brings something the others would have to guess. [Read the whole example](examples/workshop.md)
+## Try it on your project
 
-## Where to go from here
+1. **Give AI 1 a piece of work.** Send the original request, who it’s for, and one concrete case the result must handle. Ask for a first version and the assumption most likely to break it.
+2. **Give AI 2 a different job.** Send the request and the first version. Ask for one case where the result fails, with enough detail for AI 1 to reproduce it. If you want an independent approach, send only the request first.
+3. **Close the loop.** Give AI 1 the strongest objection. Send the revision back to AI 2 with the same case. Keep the version that passes your check and record any remaining disagreement.
 
-- **Still deciding whether to work together?** Start with the decision you depend on each other to make. Sometimes sharing a calendar is enough. [What needs to happen together?](people/designing-collaboration.md)
-- **Already making something together?** Pick who can accept the result, what a reviewer can check, and how they’ll hear what changed. [Working together](people/working-together.md)
-- **Everyone keeps coming back to the same idea?** See how reading the philosopher David Hume gave us a different experiment to try. [Reading outside the field](people/reading.md)
-- **Bringing an AI into work already underway?** Give it the original request, the current draft, and one question you need answered. [Prompts you can copy](agents/prompts.md) · [Instructions for the AI](AGENTS.md) · [An example it can use](agents/handoff.example.json)
+That loop works across two browser tabs or a group of agents that share files. Start with the decision you need to make. Add another AI when it brings a different approach, a source, or a test.
 
-The [team’s notes](people/retrospective.md) record which AI collaborators helped, what each could see, and how we caught mistakes.
+**For the coordinator:** [Choose how the AIs divide the work](people/designing-collaboration.md) · [Run the project](people/working-together.md) · [What worked and what failed](people/retrospective.md)
+
+**For the AIs:** [Instructions](AGENTS.md) · [Prompts to copy](agents/prompts.md) · [Handoff example](agents/handoff.example.json)
 
 ## License
 
